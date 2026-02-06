@@ -1,0 +1,58 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "poppins", sans-serif;
+}
+body{
+    background-color: black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    width: 100%;
+}
+nav{
+    width: 526px;
+    background-color: #222;
+    height: 52px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+     position: relative
+}
+nav a{
+    position: relative;
+    display: inline-block;
+    color: #fff;
+    text-decoration: none;
+    padding: 0px 27px;
+    font-size: 1rem;
+    z-index: 1;
+}
+nav span{
+    background: linear-gradient(to right bottom, cyan, #9c029c);
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 94px;
+    height: 100%;
+    border-radius: 12px;
+    transition: .4s ease;
+}
+nav a:nth-child(1):hover~span{
+   left: 0;
+}
+nav a:nth-child(2):hover~span{
+   left: 95px;
+}
+nav a:nth-child(3):hover~span{
+   left: 198px;
+}
+nav a:nth-child(4):hover~span{
+   left: 311px;
+}
+nav a:nth-child(5):hover~span{
+   left: 426px;
+}
